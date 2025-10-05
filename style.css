@@ -1,0 +1,69 @@
+/* HERO SECTION */
+.container
+{
+    width: 75%;
+    margin: auto;
+    /* margin-top: 50px; */
+}
+.hero-text
+{
+    float: left;
+    width: 40%;
+}
+.hero-img
+{
+    float: right;
+    width: 35%;
+    margin-right: 100px;
+    margin-top: 70px;
+}
+.hero-text h1
+{
+    font-size:65px ;
+}
+.hero-text p
+{
+    font-size: 20px;
+    color: gray;
+}
+.hero-img img
+{
+    border-radius: 5%;
+}
+.hero-text button
+{
+    padding: 20px;
+    margin: 10px;
+    font-size: 20px;
+    border-radius: 10%;
+    border-color: lightgray;
+}
+.btn-hero1
+{
+    background-color: black;
+    color: white;
+}
+.btn-hero2
+{
+    background-color: white;
+    color:rgb(70, 69, 69);
+}
+div img
+{
+    width: 100%;
+}
+.clear
+{
+    display: both;
+}
+
+/* WHY CHOOSE US */
+.whyus-text
+{
+    width: 100%;
+    text-align: center;
+}
+.card
+{
+    width: 23%;
+}
